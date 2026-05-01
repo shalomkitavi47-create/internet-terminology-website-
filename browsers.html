@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Browsers – Internet Terminology</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #1a3c6e, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    /* NAVIGATION */
+    nav {
+      background-color: #1e40af;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0.6rem 1rem;
+    }
+
+    nav a {
+      color: #bfdbfe;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    nav a.active {
+      background-color: #ffffff;
+      color: #1e40af;
+      font-weight: 600;
+    }
+
+    /* MAIN CONTENT */
+    main {
+      max-width: 860px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #1a3c6e;
+      margin-bottom: 1.2rem;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .term-image {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border: 3px solid #bfdbfe;
+    }
+
+    /* PARAGRAPH CARDS */
+    .info-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2563eb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .info-card h3 {
+      font-size: 1.1rem;
+      color: #1e40af;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-card h3 .icon {
+      font-size: 1.3rem;
+    }
+
+    .info-card p {
+      font-size: 0.97rem;
+      color: #374151;
+    }
+
+    /* HOW IT WORKS STEPS */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin: 1rem 0 0;
+    }
+
+    .step {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .step-number {
+      background: #2563eb;
+      color: white;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin: 0 auto 0.5rem;
+    }
+
+    .step p {
+      font-size: 0.9rem;
+      color: #1e3a8a;
+    }
+
+    /* EXAMPLES GRID */
+    .examples-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .example-pill {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #1e3a8a;
+      font-weight: 500;
+    }
+
+    .example-pill .pill-icon {
+      display: block;
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+
+    /* IMPORTANCE GRID */
+    .importance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    .importance-card {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .importance-card .imp-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.4rem;
+      display: block;
+    }
+
+    .importance-card h4 {
+      font-size: 0.95rem;
+      color: #1e40af;
+      margin-bottom: 0.3rem;
+    }
+
+    .importance-card p {
+      font-size: 0.85rem;
+      color: #374151;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1a3c6e;
+      color: #bfdbfe;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Internet Terminology</h1>
+    <p>Web Application Development</p>
+  </header>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="www.html">WWW</a>
+    <a href="tcp-ip.html">TCP/IP</a>
+    <a href="browsers.html" class="active">Web Browsers</a>
+    <a href="servers.html">Web Servers</a>
+    <a href="url.html">URL</a>
+    <a href="dns.html">DNS</a>
+    <a href="http.html">HTTP</a>
+    <a href="intranet.html">Intranet</a>
+    <a href="extranet.html">Extranet</a>
+    <a href="multitier.html">Multitier</a>
+    <a href="ftp.html">FTP</a>
+    <a href="html-term.html">HTML</a>
+    <a href="web1.html">Web 1.0</a>
+    <a href="web2.html">Web 2.0</a>
+    <a href="web3.html">Web 3.0</a>
+    <a href="web4.html">Web 4.0</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <h2>Web Browsers</h2>
+
+    <!-- IMAGE -->
+    <img src="images/IMAGENAME.jpg"
+         alt="Different web browser logos"
+         class="term-image">
+
+    <!-- CARD 1: What is a Web Browser -->
+    <div class="info-card">
+      <h3><span class="icon">🌐</span> What is a Web Browser?</h3>
+      <p>
+        A web browser is a software application used to access, retrieve, and display
+        information on the World Wide Web. Browsers act as a bridge between users and
+        the internet — they request web pages from servers and display them in a readable
+        format including text, images, and videos.
+      </p>
+    </div>
+
+    <!-- CARD 2: How Browsers Work -->
+    <div class="info-card">
+      <h3><span class="icon">⚙️</span> How Do Web Browsers Work?</h3>
+      <p>Every time you visit a website, your browser follows these steps:</p>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <p>You enter a <strong>URL</strong> (e.g., google.com)</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <p>Browser sends a request via <strong>HTTP/HTTPS</strong></p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <p>The server responds with <strong>web page data</strong></p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <p>Browser reads the <strong>HTML, CSS &amp; JavaScript</strong></p>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <p>The page is <strong>displayed</strong> on your screen</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3: Real-World Examples -->
+    <div class="info-card">
+      <h3><span class="icon">💡</span> Real-World Examples</h3>
+      <p>You use web browsers every day for:</p>
+      <div class="examples-grid">
+        <div class="example-pill"><span class="pill-icon">🔍</span>Google Search</div>
+        <div class="example-pill"><span class="pill-icon">▶️</span>YouTube</div>
+        <div class="example-pill"><span class="pill-icon">📧</span>Gmail</div>
+        <div class="example-pill"><span class="pill-icon">🛒</span>Online Shopping</div>
+        <div class="example-pill"><span class="pill-icon">📱</span>Social Media</div>
+        <div class="example-pill"><span class="pill-icon">🏦</span>Online Banking</div>
+      </div>
+    </div>
+
+    <!-- CARD 4: Importance -->
+    <div class="info-card">
+      <h3><span class="icon">⭐</span> Why Are Web Browsers Important?</h3>
+      <div class="importance-grid">
+        <div class="importance-card">
+          <span class="imp-icon">🌍</span>
+          <h4>Access to the WWW</h4>
+          <p>Without browsers, you cannot view any websites or online content.</p>
+        </div>
+        <div class="importance-card">
+          <span class="imp-icon">⚡</span>
+          <h4>Easy Information Retrieval</h4>
+          <p>Makes finding information fast and simple for everyone.</p>
+        </div>
+        <div class="importance-card">
+          <span class="imp-icon">🛠️</span>
+          <h4>Supports Online Services</h4>
+          <p>Enables banking, shopping, learning, and communication.</p>
+        </div>
+        <div class="importance-card">
+          <span class="imp-icon">📈</span>
+          <h4>Enhances Productivity</h4>
+          <p>Extensions and tools built into browsers improve efficiency.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Internet Terminology Website </p>
+  </footer>
+
+</body>
+</html>

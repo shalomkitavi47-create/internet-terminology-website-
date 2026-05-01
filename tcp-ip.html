@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TCP/IP – Internet Terminology</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #1a3c6e, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    /* NAVIGATION */
+    nav {
+      background-color: #1e40af;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0.6rem 1rem;
+    }
+
+    nav a {
+      color: #bfdbfe;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    nav a.active {
+      background-color: #ffffff;
+      color: #1e40af;
+      font-weight: 600;
+    }
+
+    /* MAIN CONTENT */
+    main {
+      max-width: 860px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #1a3c6e;
+      margin-bottom: 1.2rem;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .term-image {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border: 3px solid #bfdbfe;
+    }
+
+    /* PARAGRAPH CARDS */
+    .info-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2563eb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .info-card h3 {
+      font-size: 1.1rem;
+      color: #1e40af;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-card h3 .icon {
+      font-size: 1.3rem;
+    }
+
+    .info-card p {
+      font-size: 0.97rem;
+      color: #374151;
+    }
+
+    /* HOW IT WORKS STEPS */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1rem 0 0;
+    }
+
+    .step {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .step-number {
+      background: #2563eb;
+      color: white;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin: 0 auto 0.5rem;
+    }
+
+    .step p {
+      font-size: 0.9rem;
+      color: #1e3a8a;
+    }
+
+    /* HISTORY TIMELINE */
+    .timeline {
+      list-style: none;
+      margin: 0.5rem 0 0;
+    }
+
+    .timeline li {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 0.6rem;
+      align-items: flex-start;
+      font-size: 0.95rem;
+      color: #374151;
+    }
+
+    .timeline li .year {
+      background: #2563eb;
+      color: white;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 2px 8px;
+      border-radius: 20px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    /* EXAMPLES */
+    .examples-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .example-pill {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #1e3a8a;
+      font-weight: 500;
+    }
+
+    .example-pill .pill-icon {
+      display: block;
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1a3c6e;
+      color: #bfdbfe;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Internet Terminology</h1>
+    <p>Web Application Development</p>
+  </header>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="www.html">WWW</a>
+    <a href="tcp-ip.html" class="active">TCP/IP</a>
+    <a href="browsers.html">Web Browsers</a>
+    <a href="servers.html">Web Servers</a>
+    <a href="url.html">URL</a>
+    <a href="dns.html">DNS</a>
+    <a href="http.html">HTTP</a>
+    <a href="intranet.html">Intranet</a>
+    <a href="extranet.html">Extranet</a>
+    <a href="multitier.html">Multitier</a>
+    <a href="ftp.html">FTP</a>
+    <a href="html-term.html">HTML</a>
+    <a href="web1.html">Web 1.0</a>
+    <a href="web2.html">Web 2.0</a>
+    <a href="web3.html">Web 3.0</a>
+    <a href="web4.html">Web 4.0</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <h2>TCP/IP</h2>
+
+    <!-- IMAGE -->
+    <img src="images/IMAGENAME.jpg"
+         alt="Diagram illustrating how TCP/IP works"
+         class="term-image">
+
+    <!-- CARD 1: What is TCP/IP -->
+    <div class="info-card">
+      <h3><span class="icon">🌐</span> What is TCP/IP?</h3>
+      <p>
+        TCP/IP (Transmission Control Protocol / Internet Protocol) is a set of communication
+        rules that allows computers to send, receive, and understand data over the internet.
+        It is the foundation of all modern internet communication, used by billions of devices
+        every single day.
+      </p>
+    </div>
+
+    <!-- CARD 2: How it works -->
+    <div class="info-card">
+      <h3><span class="icon">📦</span> How does it work?</h3>
+      <p>Think of sending data like mailing a package across the country — broken into steps:</p>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <p>TCP breaks your data into small <strong>packets</strong></p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <p>IP gives each packet a <strong>destination address</strong></p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <p>Packets travel across <strong>different network routes</strong></p>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <p>TCP <strong>reassembles</strong> all packets at the destination</p>
+        </div>
+        <div class="step">
+          <div class="step-number">5</div>
+          <p>Missing packets are <strong>requested again</strong> automatically</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3: History -->
+    <div class="info-card">
+      <h3><span class="icon">📅</span> A Brief History</h3>
+      <ul class="timeline">
+        <li><span class="year">1970s</span> Developed by Vint Cerf and Robert E. Kahn for military and research use</li>
+        <li><span class="year">1983</span> Became the official standard protocol for the internet (replacing older systems)</li>
+        <li><span class="year">Today</span> Still the core of all modern networking and internet communication</li>
+      </ul>
+    </div>
+
+    <!-- CARD 4: Real-world examples -->
+    <div class="info-card">
+      <h3><span class="icon">💡</span> Real-World Examples</h3>
+      <p>You don't see TCP/IP directly, but it powers everything you do online:</p>
+      <div class="examples-grid">
+        <div class="example-pill"><span class="pill-icon">🔍</span>Google Chrome</div>
+        <div class="example-pill"><span class="pill-icon">▶️</span>YouTube</div>
+        <div class="example-pill"><span class="pill-icon">📧</span>Gmail</div>
+        <div class="example-pill"><span class="pill-icon">💬</span>WhatsApp</div>
+        <div class="example-pill"><span class="pill-icon">🎮</span>Online Gaming</div>
+        <div class="example-pill"><span class="pill-icon">☁️</span>Cloud Services</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Internet Terminology Website</p>
+  </footer>
+
+</body>
+</html>
+
+

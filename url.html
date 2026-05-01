@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URL – Internet Terminology</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a3c6e, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    nav {
+      background-color: #1e40af;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0.6rem 1rem;
+    }
+
+    nav a {
+      color: #bfdbfe;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    nav a.active {
+      background-color: white;
+      color: #1e40af;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #1a3c6e;
+      margin-bottom: 1.2rem;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .term-image {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border: 3px solid #bfdbfe;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2563eb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .info-card h3 {
+      color: #1e40af;
+      margin-bottom: 0.6rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      background: #1a3c6e;
+      color: #bfdbfe;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Internet Terminology</h1>
+  <p>Web Application Development</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="www.html">WWW</a>
+  <a href="tcp-ip.html">TCP/IP</a>
+  <a href="browsers.html">Web Browsers</a>
+  <a href="servers.html">Web Servers</a>
+  <a href="url.html" class="active">URL</a>
+  <a href="dns.html">DNS</a>
+  <a href="http.html">HTTP</a>
+  <a href="intranet.html">Intranet</a>
+  <a href="extranet.html">Extranet</a>
+  <a href="multitier.html">Multitier</a>
+  <a href="ftp.html">FTP</a>
+  <a href="html-term.html">HTML</a>
+  <a href="web1.html">Web 1.0</a>
+  <a href="web2.html">Web 2.0</a>
+  <a href="web3.html">Web 3.0</a>
+  <a href="web4.html">Web 4.0</a>
+</nav>
+
+<main>
+
+  <h2>URL (Uniform Resource Locator)</h2>
+
+  <img src="images/IMAGENAME.jpg"
+       alt="Diagram showing structure of a URL"
+       class="term-image">
+
+  <!-- WHAT IS A URL -->
+  <div class="info-card">
+    <h3>🌐 What is a URL?</h3>
+    <p>
+      A URL (Uniform Resource Locator) is the address used to locate resources on the internet.
+      It tells your browser where to go and how to access a specific website or file.
+    </p>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="info-card">
+    <h3>⚙️ How a URL Works</h3>
+    <p>A URL provides two main instructions:</p>
+    <ul>
+      <li>Where the resource is located (server address)</li>
+      <li>How to access it (protocol like HTTP or HTTPS)</li>
+    </ul>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="info-card">
+    <h3>🔧 Key Features of URLs</h3>
+    <ul>
+      <li>Unique — each URL points to a specific resource</li>
+      <li>Readable — easy for humans to understand</li>
+      <li>Structured — follows a standard format</li>
+      <li>Protocol-based — uses HTTP, HTTPS, FTP, etc.</li>
+    </ul>
+  </div>
+
+  <!-- EXAMPLES -->
+  <div class="info-card">
+    <h3>💡 Real-World Examples</h3>
+    <ul>
+      <li>https://www.youtube.com → YouTube</li>
+      <li>https://www.facebook.com → Facebook</li>
+      <li>https://www.amazon.com → Amazon</li>
+    </ul>
+  </div>
+
+  <!-- IMPORTANCE -->
+  <div class="info-card">
+    <h3>📌 Importance of URLs</h3>
+    <ul>
+      <li>Allow easy access to websites and resources</li>
+      <li>Enable navigation between web pages</li>
+      <li>Help organize information on the web</li>
+      <li>Essential for all web browsing activities</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Internet Terminology Website | Web App Dev</p>
+</footer>
+
+</body>
+</html>

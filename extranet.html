@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Extranet – Internet Terminology</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a3c6e, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    nav {
+      background-color: #1e40af;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0.6rem 1rem;
+    }
+
+    nav a {
+      color: #bfdbfe;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    nav a.active {
+      background-color: white;
+      color: #1e40af;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #1a3c6e;
+      margin-bottom: 1.2rem;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .term-image {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border: 3px solid #bfdbfe;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2563eb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .info-card h3 {
+      color: #1e40af;
+      margin-bottom: 0.6rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      background: #1a3c6e;
+      color: #bfdbfe;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Internet Terminology</h1>
+  <p>Web Application Development</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="www.html">WWW</a>
+  <a href="tcp-ip.html">TCP/IP</a>
+  <a href="browsers.html">Web Browsers</a>
+  <a href="servers.html">Web Servers</a>
+  <a href="url.html">URL</a>
+  <a href="dns.html">DNS</a>
+  <a href="http.html">HTTP</a>
+  <a href="intranet.html">Intranet</a>
+  <a href="extranet.html" class="active">Extranet</a>
+  <a href="multitier.html">Multitier</a>
+  <a href="ftp.html">FTP</a>
+  <a href="html-term.html">HTML</a>
+  <a href="web1.html">Web 1.0</a>
+  <a href="web2.html">Web 2.0</a>
+  <a href="web3.html">Web 3.0</a>
+  <a href="web4.html">Web 4.0</a>
+</nav>
+
+<main>
+
+  <h2>Extranet</h2>
+
+  <img src="images/IMAGENAME.jpg"
+       alt="Extranet network diagram"
+       class="term-image">
+
+  <!-- WHAT IS EXTRANET -->
+  <div class="info-card">
+    <h3>🌐 What is an Extranet?</h3>
+    <p>
+      An extranet is a private network that allows controlled access to external users
+      such as partners, suppliers, or customers, while still being managed by an organization.
+    </p>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="info-card">
+    <h3>⚙️ How an Extranet Works</h3>
+    <ul>
+      <li>Resources are hosted on internal servers</li>
+      <li>External users are given login credentials</li>
+      <li>Access is restricted to specific sections</li>
+      <li>Secure connections (HTTPS or VPN) are used</li>
+      <li>Users interact with shared data safely</li>
+    </ul>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="info-card">
+    <h3>🔧 Key Features</h3>
+    <ul>
+      <li>Controlled external access</li>
+      <li>Strong security and authentication</li>
+      <li>Uses internet technologies (HTTP, TCP/IP)</li>
+      <li>Supports collaboration with external users</li>
+    </ul>
+  </div>
+
+  <!-- EXAMPLES -->
+  <div class="info-card">
+    <h3>💡 Real-World Examples</h3>
+    <ul>
+      <li>Supplier portals for inventory management</li>
+      <li>Customer portals for order tracking</li>
+      <li>Business-to-business (B2B) systems</li>
+      <li>University portals for students and parents</li>
+      <li>Healthcare systems sharing patient data securely</li>
+    </ul>
+  </div>
+
+  <!-- IMPORTANCE -->
+  <div class="info-card">
+    <h3>📌 Importance of Extranet</h3>
+    <ul>
+      <li>Improves collaboration between organizations</li>
+      <li>Speeds up communication and transactions</li>
+      <li>Maintains security while sharing data</li>
+      <li>Supports supply chains and partnerships</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Internet Terminology Website</p>
+</footer>
+
+</body>
+</html>

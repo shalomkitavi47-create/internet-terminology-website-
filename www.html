@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WWW – Internet Terminology</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #1a3c6e, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    /* NAVIGATION */
+    nav {
+      background-color: #1e40af;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0.6rem 1rem;
+    }
+
+    nav a {
+      color: #bfdbfe;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    nav a.active {
+      background-color: #ffffff;
+      color: #1e40af;
+      font-weight: 600;
+    }
+
+    /* MAIN CONTENT */
+    main {
+      max-width: 860px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #1a3c6e;
+      margin-bottom: 1.2rem;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .term-image {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border: 3px solid #bfdbfe;
+    }
+
+    /* PARAGRAPH CARDS */
+    .info-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2563eb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .info-card h3 {
+      font-size: 1.1rem;
+      color: #1e40af;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-card h3 .icon {
+      font-size: 1.3rem;
+    }
+
+    .info-card p {
+      font-size: 0.97rem;
+      color: #374151;
+    }
+
+    /* TECHNOLOGIES GRID */
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .tech-card {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1.1rem;
+    }
+
+    .tech-card .tech-icon {
+      font-size: 1.6rem;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .tech-card h4 {
+      font-size: 0.95rem;
+      color: #1e40af;
+      margin-bottom: 0.3rem;
+    }
+
+    .tech-card p {
+      font-size: 0.85rem;
+      color: #374151;
+    }
+
+    /* EXAMPLES GRID */
+    .examples-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin-top: 0.75rem;
+    }
+
+    .example-pill {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #1e3a8a;
+      font-weight: 500;
+    }
+
+    .example-pill .pill-icon {
+      display: block;
+      font-size: 1.4rem;
+      margin-bottom: 4px;
+    }
+
+    /* HISTORY TIMELINE */
+    .timeline {
+      list-style: none;
+      margin: 0.5rem 0 0;
+    }
+
+    .timeline li {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 0.6rem;
+      align-items: flex-start;
+      font-size: 0.95rem;
+      color: #374151;
+    }
+
+    .timeline li .year {
+      background: #2563eb;
+      color: white;
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 2px 8px;
+      border-radius: 20px;
+      white-space: nowrap;
+      margin-top: 2px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1a3c6e;
+      color: #bfdbfe;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Internet Terminology</h1>
+    <p>Web Application Development</p>
+  </header>
+
+  <!-- NAVIGATION BAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="www.html" class="active">WWW</a>
+    <a href="tcp-ip.html">TCP/IP</a>
+    <a href="browsers.html">Web Browsers</a>
+    <a href="servers.html">Web Servers</a>
+    <a href="url.html">URL</a>
+    <a href="dns.html">DNS</a>
+    <a href="http.html">HTTP</a>
+    <a href="intranet.html">Intranet</a>
+    <a href="extranet.html">Extranet</a>
+    <a href="multitier.html">Multitier</a>
+    <a href="ftp.html">FTP</a>
+    <a href="html-term.html">HTML</a>
+    <a href="web1.html">Web 1.0</a>
+    <a href="web2.html">Web 2.0</a>
+    <a href="web3.html">Web 3.0</a>
+    <a href="web4.html">Web 4.0</a>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <h2>World Wide Web</h2>
+
+    <!-- IMAGE -->
+    <img src="images/IMAGENAME.jpg"
+         alt="Illustration of the World Wide Web"
+         class="term-image">
+
+    <!-- CARD 1: What is the WWW -->
+    <div class="info-card">
+      <h3><span class="icon">🌐</span> What is the World Wide Web?</h3>
+      <p>
+        The World Wide Web (WWW) is a system of interlinked digital pages and resources
+        accessed over the internet using a web browser. It allows users to view and interact
+        with text, images, videos, and other multimedia through hyperlinks. It was invented
+        by Tim Berners-Lee in 1989 and forever changed how the world communicates and
+        shares information.
+      </p>
+    </div>
+
+    <!-- CARD 2: Key Technologies -->
+    <div class="info-card">
+      <h3><span class="icon">⚙️</span> Key Technologies Behind the Web</h3>
+      <p>The web operates using three main technologies:</p>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <span class="tech-icon">📄</span>
+          <h4>HTML</h4>
+          <p>HyperText Markup Language — used to create and structure web pages.</p>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">🔒</span>
+          <h4>HTTP / HTTPS</h4>
+          <p>HyperText Transfer Protocol — allows communication between your browser and servers.</p>
+        </div>
+        <div class="tech-card">
+          <span class="tech-icon">🖥️</span>
+          <h4>Web Browsers</h4>
+          <p>Applications like Chrome or Firefox used to access and display web pages.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3: A Brief History -->
+    <div class="info-card">
+      <h3><span class="icon">📅</span> A Brief History</h3>
+      <ul class="timeline">
+        <li><span class="year">1989</span> Tim Berners-Lee proposes the World Wide Web at CERN</li>
+        <li><span class="year">1991</span> The first website goes live at info.cern.ch</li>
+        <li><span class="year">1993</span> The Mosaic browser makes the web accessible to the public</li>
+        <li><span class="year">Today</span> Over 1.9 billion websites exist on the WWW worldwide</li>
+      </ul>
+    </div>
+
+    <!-- CARD 4: Real-World Examples -->
+    <div class="info-card">
+      <h3><span class="icon">💡</span> Everyday Platforms on the WWW</h3>
+      <p>Here are platforms you already use that exist on the World Wide Web:</p>
+      <div class="examples-grid">
+        <div class="example-pill"><span class="pill-icon">🔍</span>Google</div>
+        <div class="example-pill"><span class="pill-icon">▶️</span>YouTube</div>
+        <div class="example-pill"><span class="pill-icon">👥</span>Facebook</div>
+        <div class="example-pill"><span class="pill-icon">🛒</span>Amazon</div>
+        <div class="example-pill"><span class="pill-icon">📖</span>Wikipedia</div>
+        <div class="example-pill"><span class="pill-icon">📧</span>Gmail</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Internet Terminology Website | Web App Dev</p>
+  </footer>
+
+</body>
+</html>

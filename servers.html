@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Servers – Internet Terminology</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f4f8;
+      color: #2d3748;
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a3c6e, #2563eb);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    header p {
+      opacity: 0.85;
+    }
+
+    nav {
+      background-color: #1e40af;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding: 0.6rem 1rem;
+    }
+
+    nav a {
+      color: #bfdbfe;
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    nav a:hover {
+      background-color: #2563eb;
+      color: white;
+    }
+
+    nav a.active {
+      background-color: white;
+      color: #1e40af;
+      font-weight: 600;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    main h2 {
+      font-size: 2rem;
+      color: #1a3c6e;
+      margin-bottom: 1.2rem;
+      border-left: 5px solid #2563eb;
+      padding-left: 0.75rem;
+    }
+
+    .term-image {
+      width: 100%;
+      max-height: 320px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      border: 3px solid #bfdbfe;
+    }
+
+    .info-card {
+      background: white;
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-left: 5px solid #2563eb;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    }
+
+    .info-card h3 {
+      color: #1e40af;
+      margin-bottom: 0.6rem;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .step {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .step-number {
+      background: #2563eb;
+      color: white;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      margin: 0 auto 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    footer {
+      background: #1a3c6e;
+      color: #bfdbfe;
+      text-align: center;
+      padding: 1.2rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Internet Terminology</h1>
+  <p>Web Application Development</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="www.html">WWW</a>
+  <a href="tcp-ip.html">TCP/IP</a>
+  <a href="browsers.html">Web Browsers</a>
+  <a href="servers.html" class="active">Web Servers</a>
+  <a href="url.html">URL</a>
+  <a href="dns.html">DNS</a>
+  <a href="http.html">HTTP</a>
+  <a href="intranet.html">Intranet</a>
+  <a href="extranet.html">Extranet</a>
+  <a href="multitier.html">Multitier</a>
+  <a href="ftp.html">FTP</a>
+  <a href="html-term.html">HTML</a>
+  <a href="web1.html">Web 1.0</a>
+  <a href="web2.html">Web 2.0</a>
+  <a href="web3.html">Web 3.0</a>
+  <a href="web4.html">Web 4.0</a>
+</nav>
+
+<main>
+
+  <h2>Web Servers</h2>
+
+  <img src="images/IMAGENAME.jpg"
+       alt="Web server concept diagram"
+       class="term-image">
+
+  <!-- WHAT IS IT -->
+  <div class="info-card">
+    <h3>🌐 What is a Web Server?</h3>
+    <p>
+      A web server is a combination of hardware and software that stores websites,
+      processes user requests, and delivers web pages over the internet.
+      It is what makes websites accessible when you type in a URL.
+    </p>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="info-card">
+    <h3>⚙️ How it Works</h3>
+
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-number">1</div>
+        <p>User enters a URL in the browser</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">2</div>
+        <p>Browser sends request via HTTP/HTTPS</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">3</div>
+        <p>Server receives and processes request</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">4</div>
+        <p>Server sends back website files</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">5</div>
+        <p>Browser displays the webpage</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="info-card">
+    <h3>🔧 Key Features</h3>
+    <ul>
+      <li>Handles HTTP and HTTPS requests</li>
+      <li>Stores website files (HTML, CSS, images, videos)</li>
+      <li>Supports dynamic content (logins, forms, databases)</li>
+      <li>Can handle many users at once</li>
+      <li>Provides security using SSL/TLS encryption</li>
+    </ul>
+  </div>
+
+  <!-- IMPORTANCE -->
+  <div class="info-card">
+    <h3>💡 Importance of Web Servers</h3>
+    <ul>
+      <li>Make websites accessible on the internet</li>
+      <li>Enable communication between users and websites</li>
+      <li>Support online services like banking and shopping</li>
+      <li>Ensure fast and efficient delivery of content</li>
+    </ul>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Internet Terminology Website</p>
+</footer>
+
+</body>
+</html>
